@@ -1,3 +1,6 @@
+/** @jsxImportSource react */
+// Explicit jsxImportSource keeps JSX on react/jsx-runtime when Playwright's
+// Node test loader imports this module via home-prose-components.tsx.
 import type { MDXComponents } from "mdx/types";
 import Mermaid from "@/components/MermaidLazy";
 
